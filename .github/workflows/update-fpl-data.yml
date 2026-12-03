@@ -2,12 +2,15 @@ name: Update Auction League FPL data
 
 on:
   schedule:
-    # Every 5 minutes — GitHub Actions' practical floor for scheduled workflows.
-    # The script is cheap to run off-season/off-gameweek — it just refreshes the
-    # player pool and no-ops on live scores. In practice GitHub deprioritizes
-    # frequent schedules under load, so runs can land hours apart — the push
-    # trigger below is what actually gets a feed-wording change live quickly.
-    - cron: "*/5 * * * *"
+    # Every 15 minutes. */5 (GitHub's practical floor) sat well below what
+    # GitHub actually honors under load — it was getting deprioritized so hard
+    # that runs landed 14+ hours apart during a live gameweek, including once
+    # on 2026-12-03. 15 minutes is still frequent enough for live scores to
+    # feel current, and GitHub holds to intervals in this range far more
+    # reliably. The push trigger below still exists for the same reason as
+    # before — getting a feed-wording change live immediately, not waiting on
+    # the schedule either way.
+    - cron: "*/15 * * * *"
   push:
     branches:
       - main
