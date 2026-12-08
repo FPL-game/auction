@@ -14,13 +14,32 @@ How each entry was measured:
 
 ---
 
-## Two styles so far
-- **Talking to camera (01–03):** speech carries it. Quiet phone-mic audio,
-  real rooms, jump cuts every 4–7 s. Realism depends on the voice and lip
-  sync.
-- **Music montage (Account A):** text and music carry it. No speech,
-  beat cuts every 1–1.5 s, small or back-turned figures in landscapes,
-  -14 LUFS. Much easier to make convincing with AI.
+## The five styles (16 reels, 14 unique)
+
+| Style | Entries | Carried by | Length | Cut every | Audio | Ease with AI |
+|---|---|---|---|---|---|---|
+| Talking to camera | 01–03 | Voice | 2–4 min | 4–7 s | Raw phone mic, -21 to -29 LUFS, pauses ≤1–3 s | Hardest |
+| Sponsored story ad | 04 | Voice-over + captions + B-roll | ~60 s | ~1.5 s | VO, -14 LUFS | Medium |
+| Travel / lifestyle montage | Account A, 08, 09 | Music + on-screen text | 9–40 s | 1–1.5 s, on the beat | Music, -14 LUFS, no gaps | Easy |
+| Fashion pose clip | 05, 06 | Music + strong backdrop | 4–5 s | 0–1 cuts | Music, -8 to -17 LUFS | Easiest |
+| Recipe / how-to | 07 | Hands + real sound | ~40 s | ~1 s, then slower | Natural sound, -23 LUFS, wide range | Medium (hands) |
+
+## Rules that held across all 14
+1. **Hook in the first 2–3 s**: big on-screen text, a confession, a
+   "everyone does X, but have you heard of Y", a chat-bubble joke, or a
+   striking first image.
+2. **Vertical 9:16, phone look.** No cinematic letterboxing or slow
+   establishing shots.
+3. **Short shots.** Montages cut every ~1 s on the beat; even talking videos
+   cut every 4–7 s. Nothing sits still without a reason.
+4. **Hands and bodies are always doing something.**
+5. **Real places with their own light**: window daylight, warm downlights,
+   tropical sun, station fluorescents. The light sets the mood.
+6. **Audio matches the style**: raw and quiet for talking and cooking,
+   normalised and continuous for music-led edits. Never a polished studio
+   voice over a phone-shot room.
+7. **Products sit inside the lifestyle** (app on a plane, laptop in a café),
+   not in a separate pitch segment.
 
 ## Common patterns for talking to camera (01–03)
 
@@ -254,8 +273,53 @@ talking to camera.** The words are on-screen text, not speech.
 
 ---
 
+### 07 — Recipe clip: home kitchen, hands and bowl, real kitchen sound
+- **Format:** quick recipe (salmon rice bowl), 37 s, no talking to camera.
+- **Framing:** fixed phone at counter height, square-on. The face is often
+  cropped out (torso and hands only). Cuts to overhead close-ups of hands
+  (flaking fish, pressing rice, pouring sauce from a bottle).
+- **Room:** clean modern kitchen, white counter, wood cabinets, steel
+  appliances. Daylight plus kitchen lights, neutral.
+- **Wardrobe:** plain cream sweatshirt, hair tied back.
+- **Ending:** eats a bite with chopsticks and does a chef's-kiss reaction.
+- **Edit:** 28 cuts, about 1 every 0.8–1 s in the first 15 s, slowing to
+  2 s for the eating at the end.
+- **Audio:** -22.7 LUFS with a **huge LRA of 24.8 LU** and 16 pauses
+  (longest 2.5 s). Real kitchen sounds (scraping, pouring, crunching) with
+  quiet gaps: an ASMR-style mix, not a music bed. (Inferred from the
+  numbers; not listened to.)
+
+### 08 — Luxury resort montage: Maldives, POV and details
+- **Format:** 17 s, music only, no text.
+- **Shots:** follow-cam walking down a jetty, a speedboat ride with an arm
+  out, a beach cabana with cushions, a staff member pouring wine, a picnic
+  box opened by hand, a hand holding a coconut, palm trees, a white beach,
+  turquoise water with overwater villas.
+- **Edit:** a cut almost exactly every 1.0 s, metronomic, on the beat.
+- **Light:** hard midday tropical sun, deep blue sky, saturated turquoise.
+- **Wardrobe:** cream slip dress, straw sun hat, sunglasses.
+- **Audio:** -14.1 LUFS, **LRA 0.4 LU** (a flat, compressed music track).
+- Low resolution (360×640) in this download.
+
+### 09 — City travel vlog: Turkey, sponsored, text hook in Russian
+- **Format:** 40 s travel montage with a brand partner name in the opening
+  text (Russian: "Exploring Turkey with [brand]").
+- **Hook:** a mirror selfie in a hotel room with a bold two-line title
+  (white caps plus a yellow script word) and the brand name.
+- **Shots:** sweet-shop display close-up, old stone shop with flowers and a
+  flag, an ice-cream vendor, a yacht in the harbour, ancient columns, her
+  at ruins (selfie arm out, side profile with sunglasses), at a seaside
+  viewpoint, a seafood lunch with a glass of wine, a castle wall at dusk,
+  a lit archway at night.
+- **Arc:** morning hotel → day sights → lunch → dusk → night.
+- **Edit:** 40 cuts, almost exactly every 1.0 s on the beat after the hook.
+- **Light:** bright blue-sky daylight with strong colour, ending in warm
+  night lighting.
+- **Audio:** -14.1 LUFS, LRA 3.5 LU, continuous music.
+
+---
+
 ## Wanted next
-Different settings (car, kitchen, outdoors/walking, gym, desk, bathroom
-mirror), different formats (storytime, unboxing, POV skit, voice-over over
-B-roll, reaction), different people and energy levels, and references from
-the target product's niche.
+Still missing: car, gym, desk, bathroom mirror, walking-and-talking
+outdoors; storytime, unboxing, POV skit, reaction; male creators; and
+references from the target product's niche.
