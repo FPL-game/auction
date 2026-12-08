@@ -14,7 +14,15 @@ How each entry was measured:
 
 ---
 
-## Common patterns (so far: 3 videos)
+## Two styles so far
+- **Talking to camera (01–03):** speech carries it. Quiet phone-mic audio,
+  real rooms, jump cuts every 4–7 s. Realism depends on the voice and lip
+  sync.
+- **Music montage (Account A):** text and music carry it. No speech,
+  beat cuts every 1–1.5 s, small or back-turned figures in landscapes,
+  -14 LUFS. Much easier to make convincing with AI.
+
+## Common patterns for talking to camera (01–03)
 
 1. **Fixed phone at eye level.** The camera never moves; the person moves
    toward the lens for detail and back to talk.
@@ -102,6 +110,77 @@ How each entry was measured:
   A woman in a white bathrobe sits in a walk-in dressing room with warm wood
   shelves and recessed ceiling lights. Warm golden evening light from above,
   natural skin, holding an eyeshadow brush, mid-sentence."
+
+---
+
+## Account A — outdoor adventure travel reels (5 reels, Instagram)
+
+A completely different style from 01–03: **music-driven montages with no
+talking to camera.** The words are on-screen text, not speech.
+
+### What repeats across the account
+- **Format:** short beat-cut montages of dramatic nature spots. 9–39 s
+  (most 9–23 s).
+- **Hook as on-screen text, first 2–3 s.** Two recurring structures:
+  - "Everyone talks about / wants to [famous place]. But have you heard
+    of…", then a cut to the lesser-known place with its **name as a small
+    label** (white box, black text).
+  - Chat-message meme: "Friend: wanna go hang out at the river?" /
+    "Me: That sounds so relaxing!", then a cut that reveals the extreme
+    reality (abseiling down a waterfall).
+  - Variant: a reflective quote in **thin handwritten script**, one line per
+    shot, over a montage.
+- **The person is small in the frame, or seen from behind.** Back to camera
+  looking at the view, sitting on a cliff edge, arms raised under a
+  waterfall, a tiny figure in a huge landscape, swimming from above. Faces
+  appear only briefly (a smile at camera, a selfie).
+- **Shot types:** POV (legs dangling over a drop), drone or top-down, wide
+  establishing shot, underwater, rope swing, group moments (friends in a
+  hot spring, a birthday in a van).
+- **Edit:** cuts land on a beat, about every 1.1–1.6 s (8 cuts in 13 s,
+  20 in 23 s, 22 in 39 s). One reel is a single 9 s shot with chat bubbles
+  popping in.
+- **Light and colour:** bright midday sun or golden hour, saturated
+  turquoise water, green, orange rock. Polished, high-contrast travel grade.
+- **Wardrobe:** bright activewear (lilac, pink, red, yellow), helmets and
+  harnesses for adventure shots, beanies and puffers for cold tops.
+- **Audio:** **-14 LUFS, normalised, LRA 1.4–5.5 LU, no pauses at all.**
+  A continuous music bed (assumed from the numbers; not listened to). This is
+  the opposite of 01–03's quiet phone-mic speech.
+- **One sponsored reel (39 s)** blends the same adventure shots with
+  everyday ones (café table, laptop, phone screen showing a planning app),
+  so the product sits inside the lifestyle.
+- **Delivery:** 1080×1920 or 720×1280, 30 fps, high bitrate (sharp footage).
+
+### Why this suits AI video
+- No lip sync and no spoken voice: the two biggest giveaways are gone.
+- Small or back-turned figures hide face and hand artefacts.
+- Landscapes, water and light are where video models are strongest.
+- 1–1.5 s shots hide any drift that builds up across a 10 s generation.
+
+### Recipe
+1. Hook: 2–3 s on-screen text over the first shot (own wording, using one
+   of the structures above).
+2. 8–15 shots of 1–1.5 s, each made from one start frame (VidLab 1.5, use
+   the first 1–2 s of each 10 s clip). Mix: from behind looking at a view,
+   POV, top-down, wide with a tiny figure, one close smile.
+3. A small place-name label on the reveal shot.
+4. Music bed (Suno V6 via VidLab, or licensed music), cut on the beat,
+   final mix about -14 LUFS.
+5. For a product: 2–3 everyday shots (phone, laptop, café) between the
+   adventure shots.
+
+**Start-frame prompts:**
+- "Vertical photo, a woman in a lilac sports top sits on the edge of a high
+  sandstone cliff, back to camera, looking over a deep green canyon with a
+  waterfall. Bright midday sun, saturated colours, travel photography."
+- "Vertical photo, POV looking down at your own hiking shoes dangling over
+  a rocky ledge above a canyon, a woman sitting further along the rock.
+  Bright natural light."
+- "Vertical drone photo looking straight down at a swimmer floating in a
+  clear turquoise river pool surrounded by rocks and yellow leaves."
+- "Vertical photo, a tiny figure stands in a curved red-rock slot canyon
+  beside an emerald pool, golden reflected light."
 
 ---
 
