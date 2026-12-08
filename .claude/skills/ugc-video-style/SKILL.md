@@ -69,6 +69,20 @@ shots.
   are charged.
 - Always quote first and tell the user the price; follow any spending limit
   they set.
+- **Consistent persona without the image model:** make one text-only clip
+  with her face clearly visible, grab a frontal frame (`ffmpeg -ss 2.3 -i
+  clip.mp4 -frames:v 1 ref.jpg`), upload it (`POST /v1/uploads`), then send
+  it as `images` with `image_mode: "reference"`. Reference-mode clips open on
+  the reference frame for about 1 s (skip it) and can carry its props over
+  (keep those shots short).
+- Downloads: VidLab's media host refuses Python's default client (403); use
+  `curl -sSL`. Never re-run a paid job to re-download: list
+  `GET /v1/generations` and fetch the outputs.
+- `content_policy` blocks can hit harmless prompts (a hotel lobby walk-in);
+  they're free. Reword once and retry.
+- Explainer posts: AI footage never carries information. No readable text,
+  labels, screens or dials in AI shots; every fact goes in overlay text and
+  is checked against a source first.
 
 ## 5. Copying a creator's style
 Copy the craft (format, framing, pace, light, hook structure, text style,
