@@ -184,6 +184,76 @@ talking to camera.** The words are on-screen text, not speech.
 
 ---
 
+### 04 — Sponsored app ad: voice-over + lifestyle B-roll + captions
+- **Format:** paid partnership for a language-learning app, 59 s. A
+  confession hook ("I'm kind of embarrassed to admit… and yet I still
+  don't…"), then the product as the fix, then a discount call to action.
+- **Structure:** talking to camera in a few outfits and rooms, cut with
+  B-roll that follows a trip story: packing a suitcase, walking down an
+  airport jet bridge, using the app on a plane, sitting on a beach at
+  sunset, close-ups of the app on a phone held over a chunky knit blanket.
+- **Signature prop:** she holds a **small wireless clip mic up to her
+  mouth** in the talking shots. It signals "real creator talking to you"
+  and doubles as the audio source.
+- **Text:** white burned-in captions, low-centre, a few words per line,
+  for the whole video. A big hand-drawn-style word ("LEARN") at the end.
+  Large white text over the opening hook.
+- **Edit:** 34 cuts, about 1 every 1.5 s once it gets going (first 8 s are
+  one shot for the hook).
+- **Light:** soft daylight interiors (white rooms, sheer curtains, pampas
+  grass), plus golden-hour travel shots.
+- **Wardrobe:** cosy and bright: pink fleece, red cardigan, yellow knit.
+- **Audio:** -14.3 LUFS, LRA 3.7 LU, no pauses. Voice-over runs
+  continuously (likely with a quiet music bed; not listened to).
+
+### 05 — Fashion pose clip: night balcony, landmark behind
+- **Format:** 5 s single shot, no cuts, no text. Music only.
+- **Shot:** full body, camera at waist height, framed by open French
+  windows and curtains. A lit landmark tower fills the background at night.
+- **Body:** playful posing to the beat: arms up, a kick-back leg pose,
+  holding a glass of champagne, a hand on the window frame.
+- **Light:** warm room light on her, the bright gold landmark behind; dark
+  sky. No visible lighting kit.
+- **Wardrobe:** black strapless mini dress, hot-pink platform heels.
+- **Audio:** -16.9 LUFS, LRA 2.0 LU, continuous.
+
+### 06 — Fashion pose clip: metro platform, train passing
+- **Format:** 4 s, music only, no text. One shot then 4 fast cuts in the
+  last 2 s (about every 0.35 s).
+- **Shot:** full body, camera at hip height, standing in front of platform
+  screen doors while a train blurs past behind.
+- **Body:** casual poses to the beat: hands in pockets, a knee-up "flamingo"
+  pose, a look back over the shoulder, a spin.
+- **Light:** flat, cool fluorescent station light; the motion blur of the
+  train adds energy.
+- **Wardrobe:** pink knit off-the-shoulder top and matching shorts, pink
+  shoulder bag, slippers with white socks.
+- **Audio:** **-7.6 LUFS** (very loud, typical of a trending sound), LRA
+  1.3 LU.
+
+### What 04–06 add
+- **Sponsored ads use story + B-roll + captions**, not a long monologue.
+  Talking shots are short; the visible clip mic sells authenticity. Hook in
+  the first 2–3 s, product mid-way, offer at the end.
+- **Fashion clips are 4–5 s**, one location with a strong backdrop (a
+  landmark at night, a moving train), full body, playful poses on the beat,
+  music only. Short and easy to generate: one VidLab clip covers it.
+- Music-led clips sit at -7 to -17 LUFS; spoken ones at -14 when produced,
+  -21 to -29 when raw.
+
+**Start-frame prompts:**
+- "Vertical photo, a woman kneels on a bedroom floor packing a suitcase,
+  holding a small black clip-on microphone near her mouth, smiling at the
+  camera. Soft daylight, white wardrobe behind."
+- "Vertical full-body photo at night, a woman in a black mini dress and pink
+  platform heels poses in open French windows with a lit tower behind her,
+  holding a glass of champagne, warm room light."
+- "Vertical full-body photo, a woman in a matching pink knit set stands on
+  a metro platform in front of screen doors, a train blurring past behind
+  her, cool fluorescent light."
+
+---
+
 ## Wanted next
 Different settings (car, kitchen, outdoors/walking, gym, desk, bathroom
 mirror), different formats (storytime, unboxing, POV skit, voice-over over
